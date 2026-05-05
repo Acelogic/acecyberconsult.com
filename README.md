@@ -10,7 +10,7 @@ Static GitHub Pages site for <https://acecyberconsult.com/>.
 - `CNAME` — GitHub Pages custom domain config.
 - `.nojekyll` — disables Jekyll processing.
 - `robots.txt` / `sitemap.xml` — basic search engine hints.
-- `assets/` — logo mark, favicon, social sharing image, and profile photo.
+- `assets/` — logo mark, favicon, PNG/SVG social sharing images, touch icon, and profile photo.
 
 ## Deploy on GitHub Pages
 
@@ -40,4 +40,4 @@ Static GitHub Pages site for <https://acecyberconsult.com/>.
 
 - Confirm `mcruz@acecyberconsult.com` is configured and receiving mail.
 - Update copy if you want a narrower service focus.
-- Replace `assets/social-card.svg` with a branded PNG if a richer social preview is needed.
+- If the link preview changes later, regenerate `assets/social-card.png` from `assets/social-card.svg` and push the update.
