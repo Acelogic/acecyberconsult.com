@@ -19,13 +19,22 @@ Static GitHub Pages site for <https://acecyberconsult.com/>.
 3. In GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
 4. Select `main` and `/root`.
 5. In **Custom domain**, set `acecyberconsult.com`.
-6. In DNS, point the apex domain to GitHub Pages:
-   - `A 185.199.108.153`
-   - `A 185.199.109.153`
-   - `A 185.199.110.153`
-   - `A 185.199.111.153`
-7. Optional `www` record: `CNAME www Acelogic.github.io`.
-8. Enable **Enforce HTTPS** once GitHub finishes certificate provisioning.
+6. In Squarespace DNS, remove the **Squarespace Defaults** website records only:
+   - `A @ 198.49.23.145`
+   - `CNAME www ext-sq.squarespace.com`
+7. Keep the iCloud Mail, `_dmarc`, Apple verification, and `_domainconnect` records.
+8. Add GitHub Pages apex records:
+   - `A @ 185.199.108.153`
+   - `A @ 185.199.109.153`
+   - `A @ 185.199.110.153`
+   - `A @ 185.199.111.153`
+9. Add the `www` record: `CNAME www Acelogic.github.io`.
+10. Optional IPv6 apex records:
+    - `AAAA @ 2606:50c0:8000::153`
+    - `AAAA @ 2606:50c0:8001::153`
+    - `AAAA @ 2606:50c0:8002::153`
+    - `AAAA @ 2606:50c0:8003::153`
+11. Enable **Enforce HTTPS** once GitHub finishes certificate provisioning.
 
 ## Before launch
 
