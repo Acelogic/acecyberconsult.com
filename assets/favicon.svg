@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Acelogic Cyber Consulting logo">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a1247" />
+      <stop offset="1" stop-color="#12091f" />
+    </linearGradient>
+    <linearGradient id="purple" x1="28" y1="22" x2="102" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3e8ff" />
+      <stop offset="0.42" stop-color="#c084fc" />
+      <stop offset="1" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)" />
+  <rect x="7.5" y="7.5" width="113" height="113" rx="26.5" fill="none" stroke="#c084fc" stroke-opacity="0.42" stroke-width="3" />
+  <path d="M64 17 99 33v27c0 24-13.5 40.5-35 50-21.5-9.5-35-26-35-50V33l35-16Z" fill="#1d1233" stroke="url(#purple)" stroke-width="3.5" />
+  <path d="M64 27 90 39v22c0 17-9.5 29.5-26 37-16.5-7.5-26-20-26-37V39l26-12Z" fill="#12091f" opacity="0.86" />
+  <g stroke="url(#purple)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M40 89 58.5 42c1.9-4.8 9.1-4.8 11 0L88 89" />
+    <path d="M52 72h24" />
+  </g>
+  <g fill="#f3e8ff">
+    <circle cx="40" cy="89" r="4.2" />
+    <circle cx="88" cy="89" r="4.2" />
+    <circle cx="64" cy="38" r="4.2" />
+    <circle cx="52" cy="72" r="3.2" />
+    <circle cx="76" cy="72" r="3.2" />
+  </g>
+</svg>

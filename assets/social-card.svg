@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Acelogic Cyber Consulting LLC">
+  <defs>
+    <radialGradient id="r1" cx="18%" cy="0%" r="78%">
+      <stop stop-color="#a855f7" stop-opacity="0.42" />
+      <stop offset="1" stop-color="#12091f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="markBg" x1="106" y1="88" x2="228" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a1247" />
+      <stop offset="1" stop-color="#12091f" />
+    </linearGradient>
+    <linearGradient id="purple" x1="116" y1="94" x2="222" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3e8ff" />
+      <stop offset="0.42" stop-color="#c084fc" />
+      <stop offset="1" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#12091f" />
+  <rect width="1200" height="630" fill="url(#r1)" />
+  <circle cx="980" cy="100" r="260" fill="#e9d5ff" opacity="0.09" />
+  <circle cx="1010" cy="540" r="320" fill="#8b5cf6" opacity="0.09" />
+
+  <rect x="72" y="72" width="1056" height="486" rx="36" fill="rgba(255,255,255,0.055)" stroke="rgba(233,213,255,0.16)" />
+
+  <g transform="translate(92 92) scale(1.22)">
+    <rect x="0" y="0" width="116" height="116" rx="28" fill="url(#markBg)" />
+    <rect x="1.5" y="1.5" width="113" height="113" rx="26.5" fill="none" stroke="#c084fc" stroke-opacity="0.42" stroke-width="3" />
+    <path d="M58 11 93 27v27c0 24-13.5 40.5-35 50-21.5-9.5-35-26-35-50V27l35-16Z" fill="#1d1233" stroke="url(#purple)" stroke-width="3.5" />
+    <path d="M58 21 84 33v22c0 17-9.5 29.5-26 37-16.5-7.5-26-20-26-37V33l26-12Z" fill="#12091f" opacity="0.86" />
+    <g stroke="url(#purple)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M34 83 52.5 36c1.9-4.8 9.1-4.8 11 0L82 83" />
+      <path d="M46 66h24" />
+    </g>
+    <g fill="#f3e8ff">
+      <circle cx="34" cy="83" r="4.2" />
+      <circle cx="82" cy="83" r="4.2" />
+      <circle cx="58" cy="32" r="4.2" />
+      <circle cx="46" cy="66" r="3.2" />
+      <circle cx="70" cy="66" r="3.2" />
+    </g>
+  </g>
+
+  <text x="112" y="300" font-size="72" font-weight="850" font-family="Inter, Arial, sans-serif" fill="#faf5ff">Acelogic Cyber</text>
+  <text x="112" y="374" font-size="72" font-weight="850" font-family="Inter, Arial, sans-serif" fill="#faf5ff">Consulting LLC</text>
+  <text x="112" y="444" font-size="32" font-family="Inter, Arial, sans-serif" fill="#c9b8e8">Security reviews for products, code, and AI systems.</text>
+  <text x="112" y="506" font-size="26" font-family="Inter, Arial, sans-serif" fill="#c084fc">acecyberconsult.com</text>
+</svg>
